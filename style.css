@@ -1,7 +1,91 @@
-img{
-    width: 200px;
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 0.85rem 2rem;
+    background-color: #0f2342; /* Deep legal navy */
+    border-bottom: 3px solid #c59b27; /* Subtle gold accent */
+    box-shadow: 0 2px 10px rgba(15, 35, 66, 0.12);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-ul{
-    list-style: none;
+header img {
+  height: 44px;
+  width: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header span {
+  margin-right: auto; /* Pushes nav links to the right */
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+header nav a {
+  position: relative;
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.35rem 0;
+  transition: color 0.2s ease;
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+  color: #f3c64f;
+}
+
+header nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background-color: #f3c64f;
+  transition: width 0.2s ease;
+}
+
+header nav a:hover::after,
+header nav a:focus-visible::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    padding: 0.85rem 1.25rem;
+  }
+
+  header span {
+    font-size: 1rem;
+  }
+
+  header nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 0.65rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  header nav a {
+    font-size: 0.875rem;
+  }
 }
