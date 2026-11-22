@@ -269,3 +269,201 @@ header nav a:focus-visible::after {
     padding: 1.5rem;
   }
 }
+
+#appointment {
+  background-color: #f8fafc;
+  padding: 5rem 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#appointment .container {
+  max-width: 680px;
+}
+
+#appointment h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.95rem;
+  color: #0f2342;
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+#appointment > .container > p {
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #475569;
+  margin-bottom: 2.25rem;
+}
+
+#appointment form {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #c59b27;
+  border-radius: 10px;
+  padding: 2.5rem;
+  box-shadow: 0 8px 26px rgba(15, 35, 66, 0.07);
+  display: flex;
+  flex-direction: column;
+}
+
+#appointment label {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #0f2342;
+  margin-bottom: 0.4rem;
+}
+
+#appointment input[type="text"],
+#appointment input[type="email"],
+#appointment input[type="tel"],
+#appointment input[type="date"],
+#appointment input[type="time"] {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.98rem;
+  color: #1e293b;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#appointment input[type="text"]:focus,
+#appointment input[type="email"]:focus,
+#appointment input[type="tel"]:focus,
+#appointment input[type="date"]:focus,
+#appointment input[type="time"]:focus {
+  outline: none;
+  border-color: #0f2342;
+  box-shadow: 0 0 0 3px rgba(15, 35, 66, 0.12);
+}
+
+#appointment input[type="submit"] {
+  margin-top: 0.5rem;
+  padding: 0.95rem 1.75rem;
+  background-color: #0f2342;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#appointment input[type="submit"]:hover,
+#appointment input[type="submit"]:focus-visible {
+  background-color: #1a365d;
+  transform: translateY(-1px);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  #appointment {
+    padding: 3.5rem 1.25rem;
+  }
+
+  #appointment h2 {
+    font-size: 1.65rem;
+  }
+
+  #appointment form {
+    padding: 1.75rem 1.35rem;
+  }
+}
+
+#contact {
+  background-color: #ffffff;
+  padding: 5rem 1.5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#contact .container {
+  max-width: 860px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.95rem;
+  color: #0f2342;
+  margin-bottom: 0.75rem;
+}
+
+#contact > .container > p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #475569;
+  margin-bottom: 2.5rem;
+}
+
+/* Contact Details Grid */
+#contact ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding: 0;
+  margin: 0;
+}
+
+#contact li {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-bottom: 3px solid #c59b27;
+  border-radius: 8px;
+  padding: 1.5rem 1.25rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #1e293b;
+  word-break: break-word;
+}
+
+#contact a {
+  color: #0f2342;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#contact a:hover,
+#contact a:focus-visible {
+  color: #c59b27;
+  border-bottom-color: #c59b27;
+}
+
+#site-footer {
+  background-color: #0f2342;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-top: 3px solid #c59b27;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
+
+#site-footer p {
+  margin: 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  #contact {
+    padding: 3.5rem 1.25rem;
+  }
+
+  #contact h2 {
+    font-size: 1.65rem;
+  }
+
+  #contact ul {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
