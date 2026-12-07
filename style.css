@@ -166,6 +166,16 @@ header nav a:focus-visible::after {
   border-radius: 2px;
 }
 
+#about-us .eyebrow {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #c59b27;
+}
+
 #about-us p {
   font-size: 1.15rem;
   line-height: 1.95;
@@ -197,86 +207,99 @@ header nav a:focus-visible::after {
   }
 }
 
+/* ---------- Services ---------- */
 #services {
   background-color: #ffffff;
-  padding: 5rem 1.5rem;
-  border-bottom: 1px solid #e2e8f0;
+  padding: 6.5rem 1.5rem;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#services .container {
+  max-width: 740px;
+  padding: 0;
 }
 
 #services h2 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.95rem;
+  font-size: 2.2rem;
+  letter-spacing: 0.01em;
   color: #0f2342;
   text-align: center;
-  margin-bottom: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+#services h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin: 1rem auto 0;
+  background-color: #c59b27;
+  border-radius: 2px;
 }
 
 #services > .container > p {
-  max-width: 680px;
-  margin: 0 auto 3rem;
   text-align: center;
-  font-size: 1.05rem;
-  line-height: 1.7;
+  font-size: 1.15rem;
+  line-height: 1.95;
   color: #475569;
+  margin: 0 auto 3.5rem;
 }
 
+/* vertical list, no cards */
 #services ul {
   list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.75rem;
+  display: flex;
+  flex-direction: column;
   padding: 0;
   margin: 0;
 }
 
 #services li {
-  background-color: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-top: 4px solid #0f2342;
-  border-radius: 8px;
-  padding: 1.75rem;
-  box-shadow: 0 4px 16px rgba(15, 35, 66, 0.05);
-  transition: transform 0.2s ease, border-top-color 0.2s ease, box-shadow 0.2s ease;
+  padding: 1.75rem 0;
+  border-top: 1px solid #e2e8f0;
+  /* no background, box, or shadow */
 }
 
-#services li:hover {
-  transform: translateY(-3px);
-  border-top-color: #c59b27;
-  box-shadow: 0 10px 24px rgba(15, 35, 66, 0.1);
+#services li:last-child {
+  border-bottom: 1px solid #e2e8f0;
 }
 
 #services h3 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.3rem;
+  font-size: 1.35rem;
   color: #0f2342;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.5rem;
 }
 
 #services li p {
-  font-size: 0.98rem;
-  line-height: 1.65;
-  color: #334155;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #475569;
   margin: 0;
 }
 
-/* Responsive Adjustments */
 @media (max-width: 768px) {
   #services {
-    padding: 3.5rem 1.25rem;
+    padding: 4rem 1.5rem;
   }
 
   #services h2 {
-    font-size: 1.65rem;
+    font-size: 1.75rem;
   }
 
-  #services ul {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
+  #services > .container > p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
   }
 
   #services li {
-    padding: 1.5rem;
+    padding: 1.4rem 0;
+  }
+
+  #services h3 {
+    font-size: 1.2rem;
   }
 }
 
