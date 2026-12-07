@@ -1,114 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Aranggo-Maguera Law Office</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aranggo-Manguera Law Office in Don Carlos, Bukidnon. Land disputes, family cases, notarial services and legal advice.">
+  <title>Aranggo-Manguera Law Office</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <img src="logo.jpeg" alt="Aranggo-Maguera Law Office Logo">
-        <span>Aranggo-Maguera Law Office</span>
+  <header class="site-header">
+    <a class="brand" href="#hero">
+      <img src="logo.jpeg" alt="Aranggo-Manguera Law Office logo">
+      <span>Aranggo-Manguera Law Office</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#about-us">About</a>
+      <a href="#services">Services</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-      <nav>
-        <a href="#hero">Home</a>
-        <a href="#about-us">About Us</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-    </header>
-
-    <main>
-      <section id="hero">
-          <div class="container">
-              <h1>Welcome to Aranggo-Maguera Law Office</h1>
-              <p>Your trusted legal partner for land disputes, family cases, and notarial services.</p>
-              <a href="#appointment" class="btn">Book an Appointment</a>
-          </div>
-      </section>
-
-      <section id="about-us">
-          <div class="container">
-              <span class="eyebrow">Our Story</span>
-              <h2>About Us</h2>
-              <p>Atty. Desiree A. Manguera founded Aranggo-Manguera Law Office in 2023, 
-                after passing the 2022 Bar Examinations. She set out to serve people
-                in need with honest advice and dependable notarial work. Many of our clients
-                travel a long way to see us. This website exists so no one makes that trip only
-                to find the office closed.</p>
-            </div>
-      </section>          
-      <section id="services">
-          <div class="container">
-              <h2>Services</h2>
-              <p>Most of our cases involve land and family matters. We also handle notarial
-                work and one-on-one legal advice.</p>
-
-              <ul>
-                  <li>
-                    <h3>Legal Advice</h3>
-                    <p>Sit down with Atty. Manguera, explain your situation, and learn your options and next steps.</p>
-                  </li>
-                  <li>
-                    <h3>Land Disputes</h3>
-                    <p>Boundary conflicts, ownership claims, titles, and inheritance of property.</p>
-                  </li>
-                  <li>
-                    <h3>Family Cases</h3>
-                    <p>Support, custody, annulment, and other matters that need care as well as legal skill.</p>
-                  </li>
-                  <li>
-                    <h3>Notarial Services</h3>
-                    <p>Affidavits, deeds, contracts, and other documents notarized properly and promptly.</p>
-                  </li>
-              </ul>
-          </div>
-      </section>
-
-      <section id="appointment">
-          <div class="container">
-              <h2>Book an Appointment</h2>
-              <p>To schedule a consultation, please fill out the form below. We will get back to you as soon as possible.</p>
-              <form action="submit_appointment.php" method="post">
-                  <label for="name">Fullname:</label>
-                  <input type="text" id="name" name="name" required>
-
-                  <label for="email">Email:</label>
-                  <input type="email" id="email" name="email" required>
-
-                  <label for="phone">Phone:</label>
-                  <input type="tel" id="phone" name="phone" required>
-
-                  <label for="date">Preferred Date:</label>
-                  <input type="date" id="date" name="date" required>
-
-                  <label for="time">Preferred Time:</label>
-                  <input type="time" id="time" name="time" required>
-
-                  <input type="submit" value="Submit Appointment Request">
-              </form>
-          </div>
-      </section>
-
-      <section id="contact">
-          <div class="container">
-              <h2>Contact Us</h2>
-              <p>Call before you visit, or book online and we will confirm your time.</p>
-              <ul>
-                  <li>Email: <a href="mailto:aranggomangueralawoffice@gmail.com">aranggomangueralawoffice@gmail.com</a></li>
-                  <li>Phone: <a href="tel:09277180063">0927-718-0063</a></li>
-                  <li>Address: Purok 15 Poblacion Sur, Don Carlos, Bukidnon</li>
-              </ul>
-          </div>
-      </section>
-    </main>
-
-    <footer id="site-footer">
-      <div class="container">
-        <p>&copy; 2023 Aranggo-Manguera Law Office. All rights reserved.</p>
+  <main>
+    <section id="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Clear legal help for your land, your family, and your documents.</h1>
+          <p>Aranggo-Manguera Law Office handles land disputes, family cases, and notarial services in Don Carlos, Bukidnon.</p>
+          <a href="#appointment" class="btn">Book an appointment</a>
+        </div>
+        <aside class="office-card">
+          <h2>Visit the office</h2>
+          <p>Purok 15 Poblacion Sur, Don Carlos, Bukidnon</p>
+          <p class="note">Traveling a long way? Call first so we can confirm we are open.</p>
+          <a class="call" href="tel:09277180063">0927-718-0063</a>
+        </aside>
       </div>
+    </section>
+
+    <section id="about-us" class="section">
+      <div class="wrap about-grid">
+        <div class="about-panel">
+          <p class="year"><span>Founded</span>2023</p>
+          <ul>
+            <li>Atty. Desiree A. Manguera</li>
+            <li>Passed the 2022 Bar Examinations</li>
+            <li>Don Carlos, Bukidnon</li>
+          </ul>
+        </div>
+        <div class="about-text">
+          <h2>About us</h2>
+          <p class="story">Atty. Desiree A. Manguera founded Aranggo-Manguera Law Office in 2023, after passing the 2022 Bar Examinations.</p>
+          <p>She set out to serve people in need with honest advice and dependable notarial work. Many of our clients travel a long way to see us. This website exists so no one makes that trip only to find the office closed.</p>
+          <a href="#services" class="btn-outline">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section tint">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p class="lead">Most of our cases involve land and family matters. We also handle notarial work and one-on-one legal advice.</p>
+        <ul class="rows">
+          <li>
+            <h3>Legal advice</h3>
+            <p>Sit down with Atty. Manguera, explain your situation, and learn your options and next steps.</p>
+          </li>
+          <li>
+            <h3>Land disputes</h3>
+            <p>Boundary conflicts, ownership claims, titles, and inheritance of property.</p>
+          </li>
+          <li>
+            <h3>Family cases</h3>
+            <p>Support, custody, annulment, and other matters that need care as well as legal skill.</p>
+          </li>
+          <li>
+            <h3>Notarial services</h3>
+            <p>Affidavits, deeds, contracts, and other documents notarized properly and promptly.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="appointment" class="section">
+      <div class="wrap split">
+        <div>
+          <h2>Book an appointment</h2>
+          <p class="lead">Fill out the form and we will get back to you as soon as possible to confirm your time.</p>
+        </div>
+        <form action="submit_appointment.php" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+
+          <div class="pair">
+            <div>
+              <label for="date">Preferred date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div>
+              <label for="time">Preferred time</label>
+              <input type="time" id="time" name="time" required>
+            </div>
+          </div>
+
+          <button type="submit" class="btn">Request appointment</button>
+        </form>
+      </div>
+    </section>
+
+        <section id="contact" class="section dark">
+      <div class="wrap contact-grid">
+        <div class="contact-intro">
+          <h2>Contact us</h2>
+          <p class="lead">Call before you visit, or book online and we will confirm your time.</p>
+          <a href="#appointment" class="btn">Book an appointment</a>
+        </div>
+        <dl class="details">
+          <div class="phone">
+            <dt>Phone</dt>
+            <dd><a href="tel:09277180063">0927-718-0063</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:aranggomangueralawoffice@gmail.com">aranggomangueralawoffice@<wbr>gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Address</dt>
+            <dd><address>Purok 15 Poblacion Sur, Don Carlos, Bukidnon</address></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Aranggo-Manguera Law Office. All rights reserved.</p>
+    </div>
   </footer>
+
+  <script>
+    var d = new Date();
+    d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+    document.getElementById("date").min = d.toISOString().split("T")[0];
+  </script>
 </body>
 </html>
