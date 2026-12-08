@@ -344,15 +344,14 @@ a { color: inherit; }
 
 .rows h3 {
   font-size: 1.9rem;
-  font-weight: 400;
-  transition: color 0.25s;
   font-weight: 600;
+  transition: color 0.25s;
 }
 
 .rows p { color: var(--muted); align-self: center; transition: color 0.25s; }
 
 /* ---------- Appointment form ---------- */
-#appointment form {
+.appointment-box {
   background: var(--paper);
   border-top: 4px solid var(--gold);
   padding: 2.5rem;
@@ -399,11 +398,49 @@ form .btn {
 
 form .btn:hover { background: var(--navy-2); }
 
+.form-status {
+  text-align: center;
+  padding: 1.5rem 0.5rem;
+}
+
+.status-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(197, 155, 39, 0.15);
+  border: 2px solid var(--gold);
+  color: var(--navy);
+  margin-bottom: 1.25rem;
+}
+
+.status-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.form-status h3 {
+  font-size: 1.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.form-status p {
+  color: var(--muted);
+  max-width: 40ch;
+  margin: 0 auto 1.75rem;
+}
+
+.form-status .btn-outline {
+  background: transparent;
+  cursor: pointer;
+}
+
 /* ---------- Contact ---------- */
 .dark {
   background:
-    repeating-radial-gradient(circle at 90% 120%, transparent 0 28px, rgba(197, 155, 39, 0.1) 28px 29px),
-    var(--navy);
+    repeating-radial-gradient(circle at 10% 110%, transparent 0 28px, rgba(197, 155, 39, 0.12) 28px 29px),
+    linear-gradient(155deg, #0b1b34 0%, var(--navy) 60%, var(--navy-2) 100%);
   color: #fff;
 }
 
@@ -433,16 +470,18 @@ form .btn:hover { background: var(--navy-2); }
 .contact-intro .lead { margin: 0 0 2.25rem; }
 
 .details {
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .details > div {
   padding: 1.5rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .details dt {
-  font-size: 0.9rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--gold);
   font-weight: 600;
   margin-bottom: 0.35rem;
@@ -459,7 +498,7 @@ form .btn:hover { background: var(--navy-2); }
 
 .details .phone dd {
   font-family: var(--serif);
-  font-size: clamp(1.65rem, 4.5vw, 2.8rem);
+  font-size: clamp(1.65rem, 4.2vw, 2.5rem);
   line-height: 1.15;
 }
 
@@ -467,7 +506,7 @@ form .btn:hover { background: var(--navy-2); }
   text-decoration: underline;
   text-underline-offset: 0.25em;
   text-decoration-thickness: 1px;
-  text-decoration-color: rgba(255, 255, 255, 0.35);
+  text-decoration-color: rgba(255, 255, 255, 0.3);
   transition: color 0.2s, text-decoration-color 0.2s;
 }
 
@@ -475,85 +514,6 @@ form .btn:hover { background: var(--navy-2); }
   color: #f3c64f;
   text-decoration-color: var(--gold);
 }
-
-.details {
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.details > div {
-  padding: 1.5rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.details dt {
-  font-size: 0.9rem;
-  color: var(--gold);
-  font-weight: 600;
-  margin-bottom: 0.35rem;
-}
-
-.details dd {
-  font-size: clamp(0.95rem, 3.6vw, 1.15rem);
-  overflow-wrap: break-word;
-}
-
-.details address {
-  font-style: normal;
-}
-
-.details .phone dd {
-  font-family: var(--serif);
-  font-size: clamp(1.65rem, 4.5vw, 2.8rem);
-  line-height: 1.15;
-}
-
-.details a {
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-  text-decoration-thickness: 1px;
-  text-decoration-color: rgba(255, 255, 255, 0.35);
-  transition: color 0.2s, text-decoration-color 0.2s;
-}
-
-.details a:hover {
-  color: #f3c64f;
-  text-decoration-color: var(--gold);
-}
-
-.details {
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.details > div {
-  padding: 1.5rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.details dt {
-  font-size: 0.9rem;
-  color: var(--gold);
-  font-weight: 600;
-  margin-bottom: 0.35rem;
-}
-
-.details dd {
-  font-size: 1.15rem;
-  overflow-wrap: anywhere;
-}
-
-.details .phone dd {
-  font-family: var(--serif);
-  font-size: clamp(2rem, 4.5vw, 2.8rem);
-  line-height: 1.1;
-}
-
-.details a {
-  text-decoration: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
-  transition: color 0.2s, border-color 0.2s;
-}
-
-.details a:hover { color: #f3c64f; border-bottom-color: var(--gold); }
 
 /* ---------- Footer ---------- */
 .site-footer {
@@ -587,7 +547,7 @@ form .btn:hover { background: var(--navy-2); }
   #hero { padding: 5rem 0 8rem; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 3rem)); }
   .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
   .rows li:hover { padding-left: 1.5rem; }
-  #appointment form { padding: 1.75rem 1.25rem; }
+  .appointment-box { padding: 1.75rem 1.25rem; }
   .section { padding: 4.5rem 0; }
 
   .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -601,7 +561,7 @@ form .btn:hover { background: var(--navy-2); }
 
   .split { gap: 1.5rem; }
 
-  .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
 }
 
 @media (max-width: 480px) {
